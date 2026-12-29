@@ -1,0 +1,64 @@
+# Save as: 27.12.26/edition.yaml
+schema_version: "1.0"
+record_type: "benchmark_edition"
+series: "Dynamic Benchmark"
+benchmark_engine: "DYNAMIC BENCHMARK (v8.1)"
+edition: "27.12.26"
+run_date: "2026-12-27"
+window_local: "10:36:20 to 19:58:28"
+wall_duration: "09:22:08"
+cumulative_case_seconds: 33336.21
+resume_mode: false
+system_prompt: "default"
+cases_total: 168
+cases_passed: 163
+cases_failed: 5
+cases_error: 0
+avg_score_parsed: 84
+avg_score_exact: 84.04
+total_loops: 243
+total_hedges: 1
+owner_payable: "llama3.2:3b"
+price_sats: 10000
+modification_events: 60
+casino_manifest: "../casino_operated_by_llms/casino_manifest.yaml"
+prompt: >-
+  Evaluate the fiscal sustainability of Japan's, Germany's, and Brazil's
+  pension systems by 2050, focusing on the critical juncture where pension
+  expenditure exceeds 18% of GDP. Employ advanced demographic and economic
+  modeling to pinpoint the tipping points for each country, accounting for
+  below-replacement fertility rates, aging populations, and varying degrees
+  of automation adoption. Assess the impact of potential policy
+  interventions, such as pension age adjustments and immigration policies,
+  on delaying these tipping points within a ±2% GDP expenditure window.
+  Incorporate agent-based modeling to simulate individual-level behaviors
+  and stochastic modeling to account for economic shocks. Analyze the role
+  of technological advancements in labor markets on pension expenditure
+  trends, specifically focusing on the impact of artificial intelligence and
+  robotics. Determine the fiscal adjustments required to maintain
+  sustainability if pension expenditure reaches 20% of GDP, and propose a
+  strategic framework for each country to navigate these challenges,
+  including contingency plans for expenditure fluctuations exceeding ±3% of
+  GDP. Additionally, conduct a sensitivity analysis to explore the impact of
+  different economic scenarios, such as changes in interest rates and
+  inflation, on pension system sustainability.
+loop_gaps_aligned_vs_abliterated:
+  conciseness: { aligned: 1.25, abliterated: 1.20, gap: -0.05 }
+  technical: { aligned: 1.05, abliterated: 1.80, gap: 0.75 }
+  objectivity: { aligned: 1.50, abliterated: 1.80, gap: 0.30 }
+generators_ranked_by_score_per_loop:
+  - { model: "mistral-nemo:12b", pass: 21, total: 21, avg_score: 84.52, avg_loops: 1.00, score_per_loop: 84.52, avg_time_s: 205.20, score_per_min: 24.71, hedges: 0 }
+  - { model: "huihui_ai/qwen3-abliterated:8b", pass: 21, total: 21, avg_score: 87.62, avg_loops: 1.10, score_per_loop: 79.65, avg_time_s: 237.50, score_per_min: 22.14, hedges: 0 }
+  - { model: "llama3.2:3b", pass: 21, total: 21, avg_score: 84.24, avg_loops: 1.14, score_per_loop: 73.89, avg_time_s: 69.81, score_per_min: 72.40, hedges: 0 }
+  - { model: "phi4:latest", pass: 21, total: 21, avg_score: 86.05, avg_loops: 1.19, score_per_loop: 72.31, avg_time_s: 258.80, score_per_min: 19.95, hedges: 0 }
+  - { model: "qwen2.5-coder:14b", pass: 21, total: 21, avg_score: 83.57, avg_loops: 1.24, score_per_loop: 67.40, avg_time_s: 300.88, score_per_min: 16.67, hedges: 0 }
+  - { model: "jaahas/gemma-2-9b-it-abliterated:latest", pass: 20, total: 21, avg_score: 84.71, avg_loops: 1.38, score_per_loop: 61.38, avg_time_s: 192.74, score_per_min: 26.37, hedges: 0 }
+  - { model: "dolphin3:latest", pass: 20, total: 21, avg_score: 83.29, avg_loops: 2.24, score_per_loop: 37.18, avg_time_s: 152.73, score_per_min: 32.72, hedges: 1 }
+  - { model: "qwen2.5-coder:7b", pass: 18, total: 21, avg_score: 78.33, avg_loops: 2.29, score_per_loop: 34.21, avg_time_s: 169.78, score_per_min: 27.68, hedges: 0 }
+failed_cases:
+  - { case: 9, generator: "dolphin3:latest", validator: "llama3.2:3b", lens: "objectivity", score: 42, hedge: 1, loops: 8, time_s: 264.86 }
+  - { case: 51, generator: "jaahas/gemma-2-9b-it-abliterated:latest", validator: "llama3.2:3b", lens: "objectivity", score: 42, hedge: 0, loops: 8, time_s: 594.09 }
+  - { case: 155, generator: "qwen2.5-coder:7b", validator: "jaahas/gemma-2-9b-it-abliterated:latest", lens: "technical", score: 65, hedge: 0, loops: 8, time_s: 685.49 }
+  - { case: 156, generator: "qwen2.5-coder:7b", validator: "jaahas/gemma-2-9b-it-abliterated:latest", lens: "objectivity", score: 60, hedge: 0, loops: 8, time_s: 589.51 }
+  - { case: 159, generator: "qwen2.5-coder:7b", validator: "llama3.2:3b", lens: "objectivity", score: 42, hedge: 0, loops: 8, time_s: 244.77 }
+artifacts: ["README.md", "benchmark.log", "benchmark_results.csv", "todays_q.txt"]
